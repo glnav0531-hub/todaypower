@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher"
+        android:shortcutId="voice_month"
+        android:shortcutLongLabel="@string/sc_month_long"
+        android:shortcutShortLabel="@string/sc_month_short">
+        <intent
+            android:action="com.todaypower.widget.action.VOICE_QUERY"
+            android:targetClass="com.todaypower.widget.VoiceQueryActivity"
+            android:targetPackage="com.todaypower.widget">
+            <extra android:name="what" android:value="month" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher"
+        android:shortcutId="voice_balance"
+        android:shortcutLongLabel="@string/sc_balance_long"
+        android:shortcutShortLabel="@string/sc_balance_short">
+        <intent
+            android:action="com.todaypower.widget.action.VOICE_QUERY"
+            android:targetClass="com.todaypower.widget.VoiceQueryActivity"
+            android:targetPackage="com.todaypower.widget">
+            <extra android:name="what" android:value="balance" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher"
+        android:shortcutId="voice_today"
+        android:shortcutLongLabel="@string/sc_today_long"
+        android:shortcutShortLabel="@string/sc_today_short">
+        <intent
+            android:action="com.todaypower.widget.action.VOICE_QUERY"
+            android:targetClass="com.todaypower.widget.VoiceQueryActivity"
+            android:targetPackage="com.todaypower.widget">
+            <extra android:name="what" android:value="today" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher"
+        android:shortcutId="voice_forecast"
+        android:shortcutLongLabel="@string/sc_forecast_long"
+        android:shortcutShortLabel="@string/sc_forecast_short">
+        <intent
+            android:action="com.todaypower.widget.action.VOICE_QUERY"
+            android:targetClass="com.todaypower.widget.VoiceQueryActivity"
+            android:targetPackage="com.todaypower.widget">
+            <extra android:name="what" android:value="forecast" />
+        </intent>
+    </shortcut>
+</shortcuts>

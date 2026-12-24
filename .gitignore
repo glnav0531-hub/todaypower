@@ -1,0 +1,18 @@
+# 构建产物
+build/
+build2/
+out/
+*.apk.idsig
+
+# 签名文件，绝对不要提交
+*.jks
+*.keystore
+keystore.properties
+local.properties
+
+# IDE / 系统
+.gradle/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">今日用电</string>
+    <string name="widget_name">今日用电（2×2）</string>
+    <string name="widget_name_wide">今日用电 · 宽版（4×2）</string>
+    <string name="widget_name_large">今日用电 · 大版（4×4）</string>
+    <string name="widget_desc">桌面显示最新一天的家庭用电量（数据来自网上国网）</string>
+    <string name="widget_desc_wide">宽版小窗：电量、位置、月累计并排显示</string>
+    <string name="widget_desc_large">大版小窗：大号电量、位置、月累计和最近几天用电</string>
+    <string name="widget_name_calendar">今日用电 · 用电日历</string>
+    <string name="widget_desc_calendar">桌面月历小组件：每天一格显示当天用电量或电费，今天高亮，可切月</string>
+    <string name="sc_month_short">本月用电</string>
+    <string name="sc_month_long">查本月用电</string>
+    <string name="sc_balance_short">电费余额</string>
+    <string name="sc_balance_long">查电费余额</string>
+    <string name="sc_today_short">今日用电</string>
+    <string name="sc_today_long">查今日用电</string>
+    <string name="sc_forecast_short">用电预测</string>
+    <string name="sc_forecast_long">查本月用电预测</string>
+</resources>
