@@ -4,7 +4,7 @@
 
 > 个人自用项目，非官方应用，与国网无关。接口来自公开的网页通道，属于非公开接口，随时可能变化。
 
-![首页](screenshots/home-top-bar.png)
+![今日用电](screenshots/cover.png)
 
 ## 功能
 
