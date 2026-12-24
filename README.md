@@ -28,7 +28,8 @@
 
 ## 下载安装
 
-- 直接下载仓库里的 [`todaypower-v3.7.apk`](todaypower-v3.7.apk)（约 2 MB），或用 [Releases](../../releases) 里的版本。
+- 最新版：[**Releases → v3.7**](../../releases/latest)（`todaypower-v3.7.apk`，约 2 MB）
+- 也可以直接下仓库里的 [`todaypower-v3.7.apk`](todaypower-v3.7.apk)
 - 系统要求：**Android 8.0（API 26）及以上**。
 - 安装时系统会提示“未知来源应用”，允许即可。覆盖安装会保留账号和设置。
 - 首次打开需要填网上国网的手机号和密码（就是你在「网上国网」App 里登录用的那一套）。
